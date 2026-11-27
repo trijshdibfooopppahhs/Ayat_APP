@@ -1,0 +1,13 @@
+
+name: ayat
+description: AYAT Quran reading and translation app.
+publish_to: "none"
+version: 0.1.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/data/
